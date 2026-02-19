@@ -132,7 +132,7 @@ void SlamToolbox::setParams()
   map_frame_ = std::string("map");
   map_frame_ = this->declare_parameter("map_frame", map_frame_);
 
-  base_frame_ = std::string("base_footprint");
+  base_frame_ = std::string("base_link");
   base_frame_ = this->declare_parameter("base_frame", base_frame_);
 
   resolution_ = 0.05;
