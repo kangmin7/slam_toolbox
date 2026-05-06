@@ -1,7 +1,7 @@
-# slam_toolbox for m-explore-ros2
+# slam_toolbox for m-explore-ros2-px4
 
 Custom [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) for integration
-with [m-explore-ros2](https://github.com/robo-friends/m-explore-ros2),
+with [m-explore-ros2-px4](https://github.com/kangmin7/m-explore-ros2-px4),
 targeting ROS 2 Humble
 
 ---
